@@ -1,0 +1,26 @@
+# 系统垃圾
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 编译产物
+*.exe
+*.o
+*.obj
+*.dll
+*.lib
+
+# 本地工具与缓存
+.cache/
+.vscode/
+.vs/
+*.swp
+*~
+
+# 临时文件
+cli_script_*.txt
+
+# 项目特定（发布时移走）
+# 答辩材料
+*.docx
+*.pptx
