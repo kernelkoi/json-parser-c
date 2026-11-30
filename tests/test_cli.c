@@ -8,6 +8,11 @@
  * 用法：tests/test_cli.exe [main.exe 路径]（默认使用当前目录下的 main.exe）
  */
 
+#if !defined(_WIN32) && !defined(_POSIX_C_SOURCE)
+/* glibc 在 -std=c11 严格模式下默认隐藏 popen/pclose，需显式开启 POSIX 接口 */
+#define _POSIX_C_SOURCE 200809L
+#endif
+
 #include <stdio.h>
 #include <stdbool.h>
 #include <stdlib.h>
