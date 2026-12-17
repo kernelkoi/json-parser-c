@@ -4,7 +4,7 @@
 
 **简体中文** | [English](README.md)
 
-一个使用 C 语言和标准库实现的 JSON 学习项目，包含可复用的核心库与命令行交互程序。
+一个仅使用 C 标准库实现的 JSON 学习项目，包含可复用的核心库与交互式命令行程序。 | A JSON learning project written in C with only the standard library. It contains a reusable core library and an interactive command-line program.
 
 - **核心库**（`json.h` / `json.c`）：纯 C 标准库实现，不含任何终端交互，错误通过错误码与错误详情返回，可被其他程序复用。
 - **命令行程序**（`main.c`）：只负责菜单交互，把用户输入交给核心库并展示结果。

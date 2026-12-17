@@ -5,7 +5,7 @@
 - Name: json-parser-c
 - Stack: c (C11, standard library only)
 - Tier: L2
-- Description: A JSON learning project written in C with only the standard library. It contains a reusable core library (`json.h` / `json.c`) and an interactive command-line program (`main.c`).
+- Description: 仅使用 C 标准库实现的 JSON 组装与解析学习项目，包含可复用核心库（`json.h` / `json.c`）与交互式命令行程序（`main.c`） | A JSON learning project written in C with only the standard library, containing a reusable core library (`json.h` / `json.c`) and an interactive CLI (`main.c`).
 
 ## Commands
 

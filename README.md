@@ -4,8 +4,7 @@
 
 [简体中文](README.zh-CN.md) | **English**
 
-A JSON learning project written in C with only the standard library. It contains a reusable
-core library and an interactive command-line program.
+一个仅使用 C 标准库实现的 JSON 学习项目，包含可复用的核心库与交互式命令行程序。 | A JSON learning project written in C with only the standard library. It contains a reusable core library and an interactive command-line program.
 
 - **Core library** (`json.h` / `json.c`): plain C standard library, no terminal I/O. Errors are
   reported through error codes and structured error details, so the library can be reused by
